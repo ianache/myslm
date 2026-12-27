@@ -1,0 +1,18 @@
+{
+  "engine_sha256": "550677629f4c7b2a202097bb8a2f92a34c50113edf72ab8224710652876cc74c",
+  "cache": {
+    "exit": 0,
+    "stdout": "Entendido.\nLUNA42\nHola!\n",
+    "stderr": "> > > Conversación reiniciada\n> > ",
+    "seconds": 108.12997844300025
+  },
+  "without_cache": {
+    "exit": 0,
+    "stdout": "Entendido.\nLUNA42\nHola!\n",
+    "stderr": "> > > Conversación reiniciada\n> > ",
+    "seconds": 43.63503833699997
+  },
+  "same_output": true,
+  "key_recalled": true,
+  "reset_seen": true
+}

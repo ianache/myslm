@@ -1,0 +1,8 @@
+* text=auto
+bin/chat text eol=lf
+*.py text eol=lf
+*.cpp text eol=lf
+*.gdb text eol=lf
+*.Dockerfile text eol=lf
+Makefile text eol=lf
+CMakeLists.txt text eol=lf

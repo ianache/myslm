@@ -1,0 +1,260 @@
+{
+  "case": "3",
+  "date_utc": "2026-12-27T20:14:19Z",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "model": "/work/models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "engine_sha256": "550677629f4c7b2a202097bb8a2f92a34c50113edf72ab8224710652876cc74c",
+  "cache_state": "desconocido",
+  "memory_max": "1999998976",
+  "swap_max": "0",
+  "events_before": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+  },
+  "status": "aprobado",
+  "audit": {
+    "exit": 0,
+    "stdout": "{\"exact_tokens\":1792,\"excess_tokens\":1793,\"fixture_repetitions\":880,\"fixture_suffix\":\" a\",\"exact_accepted\":true,\"excess_rejected\":true,\"history_unchanged\":true,\"complete_trim\":true,\"reset_distinct\":true}\n",
+    "stderr": "",
+    "seconds": 19.807
+  },
+  "boundary": {
+    "exact_tokens": 1792,
+    "excess_tokens": 1793,
+    "fixture_repetitions": 880,
+    "fixture_suffix": " a",
+    "exact_accepted": true,
+    "excess_rejected": true,
+    "history_unchanged": true,
+    "complete_trim": true,
+    "reset_distinct": true
+  },
+  "conversation": {
+    "exit": 0,
+    "stdout": "Sí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\nSí\n Sí\n Sí\n Sí\n Sí\nEn un mundo donde el tiempo se detiene y los días se convierten en eternos, vive una joven llamada Elena. Elena es una maga de renombre, pero su magia no es solo para el bien. Su poder se ha convertido en una fuerza destructiva, y cada noche, cuando el sol se oculta, Elena se vuelve loca.\n\nElena es una joven de 25 años, con cabello castaño oscuro y ojos verdes que parecen el cielo en la noche. Su cuerpo es robusto y fuerte, pero su mente es más que eso. Su magia es poderosa, pero también destructiva. Cuando su magia se desborda, se convierte en un monstruo que se alimenta de la muerte y la destrucción.\n\nElena vive en un mundo donde los humanos han sido reemplazados por criaturas de magia, y la magia es el único medio de vida. Elena es una maga de renombre, pero su magia se ha vuelto una fuerza destructiva. Su poder se ha convertido en una fuerza destructiva, y cada noche, cuando el sol se oculta, Elena se vuelve\n",
+    "stderr": "> [test prompt_tokens=1792 generated=2 first_ms=120961 seconds=121.68]\n> Aviso: se retiraron turnos antiguos\n[test prompt_tokens=30 generated=2 first_ms=593.001 seconds=0.874986]\n> [test prompt_tokens=47 generated=2 first_ms=982.14 seconds=1.23251]\n> [test prompt_tokens=64 generated=2 first_ms=1265.27 seconds=2.12628]\n> [test prompt_tokens=81 generated=2 first_ms=2914.32 seconds=4.5606]\n> [test prompt_tokens=98 generated=2 first_ms=5778.13 seconds=6.7978]\n> [test prompt_tokens=115 generated=2 first_ms=5652.45 seconds=8.33256]\n> [test prompt_tokens=132 generated=2 first_ms=4795.34 seconds=5.60728]\n> [test prompt_tokens=149 generated=2 first_ms=2214.12 seconds=2.73089]\n> [test prompt_tokens=166 generated=2 first_ms=3071.01 seconds=3.68724]\n> [test prompt_tokens=183 generated=2 first_ms=2809.73 seconds=3.95135]\n> [test prompt_tokens=200 generated=2 first_ms=4218.89 seconds=5.01595]\n> [test prompt_tokens=217 generated=2 first_ms=1994.37 seconds=2.4368]\n> [test prompt_tokens=234 generated=2 first_ms=2727.08 seconds=3.54894]\n> [test prompt_tokens=251 generated=2 first_ms=3625.06 seconds=4.0633]\n> [test prompt_tokens=268 generated=2 first_ms=1322.13 seconds=1.79559]\n> [test prompt_tokens=285 generated=2 first_ms=2880.17 seconds=3.3502]\n> [test prompt_tokens=302 generated=2 first_ms=1386.73 seconds=1.75184]\n> [test prompt_tokens=319 generated=2 first_ms=1702.23 seconds=1.9723]\n> [test prompt_tokens=336 generated=2 first_ms=2473.87 seconds=2.84189]\n> [test prompt_tokens=353 generated=2 first_ms=1768.71 seconds=2.25627]\n> [test prompt_tokens=370 generated=2 first_ms=2278.37 seconds=3.22604]\n> [test prompt_tokens=387 generated=2 first_ms=3526.47 seconds=4.05298]\n> [test prompt_tokens=404 generated=2 first_ms=3310.28 seconds=5.01354]\n> [test prompt_tokens=421 generated=2 first_ms=4619.94 seconds=6.02632]\n> [test prompt_tokens=438 generated=2 first_ms=5832.42 seconds=7.22014]\n> [test prompt_tokens=455 generated=2 first_ms=3805.21 seconds=5.38221]\n> [test prompt_tokens=472 generated=2 first_ms=2128.5 seconds=2.4504]\n> [test prompt_tokens=489 generated=2 first_ms=1173.54 seconds=1.48665]\n> [test prompt_tokens=506 generated=2 first_ms=1108.68 seconds=1.36271]\n> [test prompt_tokens=523 generated=2 first_ms=1502.64 seconds=1.99333]\n> Conversación reiniciada\n> > [stress: 256 tokens generados]\n[test prompt_tokens=34 generated=256 first_ms=4107.38 seconds=41.1852]\n> ",
+    "seconds": 297.286
+  },
+  "metrics": [
+    {
+      "prompt_tokens": 1792,
+      "generated": 2,
+      "first_ms": 120961.0,
+      "seconds": 121.68
+    },
+    {
+      "prompt_tokens": 30,
+      "generated": 2,
+      "first_ms": 593.001,
+      "seconds": 0.874986
+    },
+    {
+      "prompt_tokens": 47,
+      "generated": 2,
+      "first_ms": 982.14,
+      "seconds": 1.23251
+    },
+    {
+      "prompt_tokens": 64,
+      "generated": 2,
+      "first_ms": 1265.27,
+      "seconds": 2.12628
+    },
+    {
+      "prompt_tokens": 81,
+      "generated": 2,
+      "first_ms": 2914.32,
+      "seconds": 4.5606
+    },
+    {
+      "prompt_tokens": 98,
+      "generated": 2,
+      "first_ms": 5778.13,
+      "seconds": 6.7978
+    },
+    {
+      "prompt_tokens": 115,
+      "generated": 2,
+      "first_ms": 5652.45,
+      "seconds": 8.33256
+    },
+    {
+      "prompt_tokens": 132,
+      "generated": 2,
+      "first_ms": 4795.34,
+      "seconds": 5.60728
+    },
+    {
+      "prompt_tokens": 149,
+      "generated": 2,
+      "first_ms": 2214.12,
+      "seconds": 2.73089
+    },
+    {
+      "prompt_tokens": 166,
+      "generated": 2,
+      "first_ms": 3071.01,
+      "seconds": 3.68724
+    },
+    {
+      "prompt_tokens": 183,
+      "generated": 2,
+      "first_ms": 2809.73,
+      "seconds": 3.95135
+    },
+    {
+      "prompt_tokens": 200,
+      "generated": 2,
+      "first_ms": 4218.89,
+      "seconds": 5.01595
+    },
+    {
+      "prompt_tokens": 217,
+      "generated": 2,
+      "first_ms": 1994.37,
+      "seconds": 2.4368
+    },
+    {
+      "prompt_tokens": 234,
+      "generated": 2,
+      "first_ms": 2727.08,
+      "seconds": 3.54894
+    },
+    {
+      "prompt_tokens": 251,
+      "generated": 2,
+      "first_ms": 3625.06,
+      "seconds": 4.0633
+    },
+    {
+      "prompt_tokens": 268,
+      "generated": 2,
+      "first_ms": 1322.13,
+      "seconds": 1.79559
+    },
+    {
+      "prompt_tokens": 285,
+      "generated": 2,
+      "first_ms": 2880.17,
+      "seconds": 3.3502
+    },
+    {
+      "prompt_tokens": 302,
+      "generated": 2,
+      "first_ms": 1386.73,
+      "seconds": 1.75184
+    },
+    {
+      "prompt_tokens": 319,
+      "generated": 2,
+      "first_ms": 1702.23,
+      "seconds": 1.9723
+    },
+    {
+      "prompt_tokens": 336,
+      "generated": 2,
+      "first_ms": 2473.87,
+      "seconds": 2.84189
+    },
+    {
+      "prompt_tokens": 353,
+      "generated": 2,
+      "first_ms": 1768.71,
+      "seconds": 2.25627
+    },
+    {
+      "prompt_tokens": 370,
+      "generated": 2,
+      "first_ms": 2278.37,
+      "seconds": 3.22604
+    },
+    {
+      "prompt_tokens": 387,
+      "generated": 2,
+      "first_ms": 3526.47,
+      "seconds": 4.05298
+    },
+    {
+      "prompt_tokens": 404,
+      "generated": 2,
+      "first_ms": 3310.28,
+      "seconds": 5.01354
+    },
+    {
+      "prompt_tokens": 421,
+      "generated": 2,
+      "first_ms": 4619.94,
+      "seconds": 6.02632
+    },
+    {
+      "prompt_tokens": 438,
+      "generated": 2,
+      "first_ms": 5832.42,
+      "seconds": 7.22014
+    },
+    {
+      "prompt_tokens": 455,
+      "generated": 2,
+      "first_ms": 3805.21,
+      "seconds": 5.38221
+    },
+    {
+      "prompt_tokens": 472,
+      "generated": 2,
+      "first_ms": 2128.5,
+      "seconds": 2.4504
+    },
+    {
+      "prompt_tokens": 489,
+      "generated": 2,
+      "first_ms": 1173.54,
+      "seconds": 1.48665
+    },
+    {
+      "prompt_tokens": 506,
+      "generated": 2,
+      "first_ms": 1108.68,
+      "seconds": 1.36271
+    },
+    {
+      "prompt_tokens": 523,
+      "generated": 2,
+      "first_ms": 1502.64,
+      "seconds": 1.99333
+    },
+    {
+      "prompt_tokens": 34,
+      "generated": 256,
+      "first_ms": 4107.38,
+      "seconds": 41.1852
+    }
+  ],
+  "trims": 1,
+  "stress_256": true,
+  "memory_peak": "1916977152",
+  "swap_current": "0",
+  "events_after": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+  },
+  "checks": {
+    "limit": true,
+    "swap_disabled": true,
+    "peak": true,
+    "oom": true,
+    "exit": true,
+    "turns": true,
+    "near_limit": true,
+    "trim": true,
+    "stress": true,
+    "reset": true
+  }
+}

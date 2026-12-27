@@ -1,0 +1,14 @@
+{
+  "exit": 0,
+  "stdout": "15\nValencia\n\"Good morning\" se traduce al español como \"Buenos días\".\nLa lluvia obligó a cancelar el partido y se jugará el lunes.\n\"¿Puedes enviarme el informe?\"\n",
+  "stderr": "> [test prompt_tokens=43 generated=2 first_ms=15266.1 seconds=16.216]\n> Conversación reiniciada\n> [test prompt_tokens=42 generated=2 first_ms=8853.35 seconds=10.2569]\n> Conversación reiniciada\n> [test prompt_tokens=33 generated=16 first_ms=5822.63 seconds=9.01331]\n> Conversación reiniciada\n> [test prompt_tokens=49 generated=19 first_ms=3775.23 seconds=8.20915]\n> Conversación reiniciada\n> [test prompt_tokens=43 generated=11 first_ms=4547.53 seconds=15.407]\n> ",
+  "seconds": 132.97096008500012,
+  "engine_sha256": "550677629f4c7b2a202097bb8a2f92a34c50113edf72ab8224710652876cc74c",
+  "prompts": [
+    "Responde solo con el número. ¿Cuánto es 7 más 8?",
+    "Extrae solo la ciudad de «El paquete llegó a Valencia el martes».",
+    "Traduce al español «Good morning».",
+    "Resume en una frase «La lluvia obligó a cancelar el partido. Se jugará el lunes».",
+    "Reformula «Mándame el informe» como una pregunta cortés en español."
+  ]
+}

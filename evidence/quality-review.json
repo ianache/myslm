@@ -1,0 +1,14 @@
+{
+  "engine_sha256": "550677629f4c7b2a202097bb8a2f92a34c50113edf72ab8224710652876cc74c",
+  "reviewed_at_utc": "2026-12-27T20:22:49.933Z",
+  "summary": {
+    "response": "La lluvia obligó a cancelar el partido y se jugará el lunes.",
+    "pass": true,
+    "reason": "Una frase conserva la causa y la nueva fecha."
+  },
+  "polite": {
+    "response": "\"¿Puedes enviarme el informe?\"",
+    "pass": true,
+    "reason": "Pregunta cortés que solicita el informe."
+  }
+}

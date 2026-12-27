@@ -1,0 +1,43 @@
+{
+  "engine_sha256": "550677629f4c7b2a202097bb8a2f92a34c50113edf72ab8224710652876cc74c",
+  "invalid": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "Argumento inválido: --unknown\n"
+  },
+  "missing": {
+    "exit": 1,
+    "stdout": "",
+    "stderr": "gguf_init_from_file: failed to open GGUF file '/no/model.gguf'\nNo se pudo cargar el modelo GGUF\n"
+  },
+  "corrupt": {
+    "exit": 1,
+    "stdout": "",
+    "stderr": "gguf_init_from_file_impl: invalid magic characters: 'not ', expected 'GGUF'\nNo se pudo cargar el modelo GGUF\n"
+  },
+  "empty": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "Modelo o entrada inválida\n"
+  },
+  "eof": {
+    "exit": 0,
+    "stdout": "",
+    "stderr": "> "
+  },
+  "rejection": {
+    "exit": 0,
+    "stdout": "Entendido.\nLUNA42\n",
+    "stderr": "> > La entrada supera el contexto disponible\n> Entrada vacía o superior a 64 KiB\n> > "
+  },
+  "checks": {
+    "invalid": true,
+    "missing": true,
+    "corrupt": true,
+    "empty": true,
+    "eof": true,
+    "rejection": true,
+    "no_orphans": true
+  },
+  "orphan_pids": []
+}

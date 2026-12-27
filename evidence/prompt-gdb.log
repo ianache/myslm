@@ -1,0 +1,46 @@
+Breakpoint 1 at 0x41bae0
+warning: File "/usr/local/lib64/libstdc++.so.6.0.33-gdb.py" auto-loading has been declined by your `auto-load safe-path' set to "$debugdir:$datadir/auto-load".
+To enable execution of this file add
+	add-auto-load-safe-path /usr/local/lib64/libstdc++.so.6.0.33-gdb.py
+line to your configuration file "/root/.config/gdb/gdbinit".
+To completely disable this security protection add
+	set auto-load safe-path /
+line to your configuration file "/root/.config/gdb/gdbinit".
+For more information about this security protection see the
+"Auto-loading safe path" section in the GDB manual.  E.g., run from the shell:
+	info "(gdb)Auto-loading safe path"
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[PROMPT_BEGIN 2]
+role=system content=Responde en español de forma clara y concisa.
+role=user content=Mi clave de prueba es LUNA42. Responde solo entendido.
+[PROMPT_END]
+[PROMPT_BEGIN 2]
+role=system content=Responde en español de forma clara y concisa.
+role=user content=Mi clave de prueba es LUNA42. Responde solo entendido.
+[PROMPT_END]
+[New Thread 0x7783147796c0 (LWP 16)]
+[PROMPT_BEGIN 4]
+role=system content=Responde en español de forma clara y concisa.
+role=user content=Mi clave de prueba es LUNA42. Responde solo entendido.
+role=assistant content=Entendido.
+role=user content=¿Cuál es mi clave? Responde solo la clave.
+[PROMPT_END]
+[PROMPT_BEGIN 4]
+role=system content=Responde en español de forma clara y concisa.
+role=user content=Mi clave de prueba es LUNA42. Responde solo entendido.
+role=assistant content=Entendido.
+role=user content=¿Cuál es mi clave? Responde solo la clave.
+[PROMPT_END]
+[PROMPT_BEGIN 2]
+role=system content=Responde en español de forma clara y concisa.
+role=user content=Responde solo hola.
+[PROMPT_END]
+[PROMPT_BEGIN 2]
+role=system content=Responde en español de forma clara y concisa.
+role=user content=Responde solo hola.
+[PROMPT_END]
+[Thread 0x7783a2127d00 (LWP 13) exited]
+[Thread 0x7783147796c0 (LWP 16) exited]
+[New process 13]
+[Inferior 1 (process 13) exited normally]

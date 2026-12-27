@@ -1,0 +1,7 @@
+build/
+vendor/
+models/*.gguf
+reports/
+__pycache__/
+build-linux/
+.tools/

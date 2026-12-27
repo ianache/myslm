@@ -1,0 +1,8 @@
+{
+  "exit": 1,
+  "stdout": "",
+  "stderr": "No se pudo verificar el cgroup actual: El cgroup actual no limita memoria a 2 GB y swap a cero\n",
+  "engine_sha256": "550677629f4c7b2a202097bb8a2f92a34c50113edf72ab8224710652876cc74c",
+  "refuses_unlimited": true,
+  "launcher_sha256": "b697ee1c56a679927f379d89b64ffd7cfca3d43e23dd16996fd5e9329b25ca31"
+}

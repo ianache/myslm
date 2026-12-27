@@ -1,0 +1,12 @@
+{
+  "exit": 0,
+  "stdout": "Breakpoint 1 at 0x41bae0\nTo enable execution of this file add\n\tadd-auto-load-safe-path /usr/local/lib64/libstdc++.so.6.0.33-gdb.py\nline to your configuration file \"/root/.config/gdb/gdbinit\".\nTo completely disable this security protection add\n\tset auto-load safe-path /\nline to your configuration file \"/root/.config/gdb/gdbinit\".\nFor more information about this security protection see the\n\"Auto-loading safe path\" section in the GDB manual.  E.g., run from the shell:\n\tinfo \"(gdb)Auto-loading safe path\"\n[Thread debugging using libthread_db enabled]\nUsing host libthread_db library \"/lib/x86_64-linux-gnu/libthread_db.so.1\".\n[PROMPT_BEGIN 2]\nrole=system content=Responde en español de forma clara y concisa.\nrole=user content=Mi clave de prueba es LUNA42. Responde solo entendido.\n[PROMPT_END]\n[PROMPT_BEGIN 2]\nrole=system content=Responde en español de forma clara y concisa.\nrole=user content=Mi clave de prueba es LUNA42. Responde solo entendido.\n[PROMPT_END]\n[New Thread 0x7783147796c0 (LWP 16)]\nEntendido.\n[PROMPT_BEGIN 4]\nrole=system content=Responde en español de forma clara y concisa.\nrole=user content=Mi clave de prueba es LUNA42. Responde solo entendido.\nrole=assistant content=Entendido.\nrole=user content=¿Cuál es mi clave? Responde solo la clave.\n[PROMPT_END]\n[PROMPT_BEGIN 4]\nrole=system content=Responde en español de forma clara y concisa.\nrole=user content=Mi clave de prueba es LUNA42. Responde solo entendido.\nrole=assistant content=Entendido.\nrole=user content=¿Cuál es mi clave? Responde solo la clave.\n[PROMPT_END]\nLUNA42\n[PROMPT_BEGIN 2]\nrole=system content=Responde en español de forma clara y concisa.\nrole=user content=Responde solo hola.\n[PROMPT_END]\n[PROMPT_BEGIN 2]\nrole=system content=Responde en español de forma clara y concisa.\nrole=user content=Responde solo hola.\n[PROMPT_END]\nHola!\n[Thread 0x7783a2127d00 (LWP 13) exited]\n[Thread 0x7783147796c0 (LWP 16) exited]\n[New process 13]\n[Inferior 1 (process 13) exited normally]\n",
+  "stderr": "warning: File \"/usr/local/lib64/libstdc++.so.6.0.33-gdb.py\" auto-loading has been declined by your `auto-load safe-path' set to \"$debugdir:$datadir/auto-load\".\n> > > Conversación reiniciada\n> > ",
+  "engine_sha256": "550677629f4c7b2a202097bb8a2f92a34c50113edf72ab8224710652876cc74c",
+  "prompt_count": 6,
+  "checks": {
+    "earlier_prompt_has_secret": true,
+    "reset_prompt_excludes_secret": true,
+    "normal_exit": true
+  }
+}

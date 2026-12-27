@@ -1,0 +1,22 @@
+{
+  "engine_sha256": "550677629f4c7b2a202097bb8a2f92a34c50113edf72ab8224710652876cc74c",
+  "single": {
+    "exit": 0,
+    "stdout": "15\n",
+    "stderr": "",
+    "network_calls": [],
+    "trace": "/work/reports/network-single.trace"
+  },
+  "interactive": {
+    "exit": 0,
+    "stdout": "Hola!\n",
+    "stderr": "> > ",
+    "network_calls": [],
+    "trace": "/work/reports/network-interactive.trace"
+  },
+  "checks": {
+    "single": true,
+    "interactive": true
+  },
+  "launcher_sha256": "b697ee1c56a679927f379d89b64ffd7cfca3d43e23dd16996fd5e9329b25ca31"
+}
