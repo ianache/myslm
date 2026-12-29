@@ -1,0 +1,17 @@
+{
+  "actor": "",
+  "approved": false,
+  "scope": "synthetic_reviewed",
+  "dataset_authorized": false,
+  "pii_reviewed": false,
+  "frozen_before_test": false,
+  "scored_sha256": "",
+  "thresholds": {
+    "ece_upper_95_max": 0.1,
+    "macro_f1_min": 0.7,
+    "min_recall_min": 0.6,
+    "brier_delta_max": 0.01,
+    "score_mae_max": null
+  },
+  "semantic_leakage_reviewed": false
+}

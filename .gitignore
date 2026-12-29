@@ -5,3 +5,5 @@ reports/
 __pycache__/
 build-linux/
 .tools/
+datasets/
+profiles/

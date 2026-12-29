@@ -53,3 +53,7 @@ Finalmente, desde la raíz:
     make acceptance MODEL=./models/qwen2.5-1.5b-instruct-q4_k_m.gguf
 
 El comando solo devuelve éxito si todos los criterios están aprobados con evidencias ligadas al modelo, ejecutable y lanzador actuales. Los informes de ejecución se excluyen de Git; evidence/ conserva una instantánea de las pruebas sintéticas. La certificación se limita a la configuración y plataforma medidas.
+
+## API System One
+
+La API de decisiones está en desarrollo. Consulta [su guía](docs/system-one-api.md) para compilarla, preparar revisión humana y consultar los criterios pendientes. Las mediciones históricas del chat no certifican la API.

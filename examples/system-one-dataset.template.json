@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "scope": "synthetic_reviewed",
+  "question": {
+    "type": "noul",
+    "instructions": "¿El mensaje solicita ayuda urgente?"
+  },
+  "examples": [
+    {
+      "id": "example-unreviewed-001",
+      "family_id": "family-001",
+      "split": "development",
+      "state": "Necesito ayuda con mi cuenta.",
+      "label": null,
+      "origin": "synthetic",
+      "adjudicated": false,
+      "annotations": [],
+      "adjudicated_by": null
+    }
+  ]
+}

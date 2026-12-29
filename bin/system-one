@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""Lanza la API dentro de un cgroup v2 delegado, sin privilegios."""
+import os
+from pathlib import Path
+import subprocess
+import sys
+import uuid
+
+LIMIT = 2_000_000_000
+ROOT = Path(__file__).resolve().parent.parent
+
+def main():
+    if len(sys.argv) >= 3 and sys.argv[1] == '--child':
+        group = Path(sys.argv[2])
+        try:
+            (group / 'cgroup.procs').write_text(str(os.getpid()))
+            os.execv(str(ROOT / 'build' / 'system-one-api'), [str(ROOT / 'build' / 'system-one-api'), *sys.argv[3:]])
+        except OSError as exc:
+            print(f'No se pudo iniciar el motor en el cgroup: {exc}', file=sys.stderr)
+            return 1
+    if sys.platform != 'linux':
+        print('Se requiere Linux con cgroup v2 y un directorio delegado.', file=sys.stderr)
+        return 1
+    if os.environ.get('MYLLM_USE_CURRENT_CGROUP') == '1':
+        try:
+            entries = Path('/proc/self/cgroup').read_text().splitlines()
+            relative = next(line[3:] for line in entries if line.startswith('0::'))
+            group = Path('/sys/fs/cgroup') / relative.lstrip('/')
+            maximum = (group / 'memory.max').read_text().strip()
+            swap = (group / 'memory.swap.max').read_text().strip()
+            if maximum == 'max' or int(maximum) > LIMIT or swap != '0':
+                raise RuntimeError('El cgroup actual no limita memoria a 2 GB y swap a cero')
+            engine = Path(os.environ.get('MYLLM_API_ENGINE_PATH', str(ROOT / 'build' / 'system-one-api')))
+            os.execv(str(engine), [str(engine), *sys.argv[1:]])
+        except (OSError, ValueError, RuntimeError, StopIteration) as exc:
+            print(f'No se pudo verificar el cgroup actual: {exc}', file=sys.stderr)
+            return 1
+    parent = os.environ.get('MYLLM_CGROUP_PARENT')
+    if not parent:
+        print('Defina MYLLM_CGROUP_PARENT con un cgroup v2 delegado y escribible.', file=sys.stderr)
+        return 1
+    group = Path(parent) / ('myllm-' + uuid.uuid4().hex)
+    try:
+        group.mkdir()
+        limit = LIMIT - LIMIT % os.sysconf('SC_PAGE_SIZE')
+        (group / 'memory.max').write_text(str(limit))
+        (group / 'memory.swap.max').write_text('0')
+        if int((group / 'memory.max').read_text()) != limit or int((group / 'memory.swap.max').read_text()) != 0:
+            raise RuntimeError('Los límites efectivos no coinciden')
+        return subprocess.call([sys.executable, str(Path(__file__).resolve()), '--child', str(group), *sys.argv[1:]])
+    except (OSError, ValueError, RuntimeError) as exc:
+        print(f'No se pudo imponer el límite de memoria: {exc}', file=sys.stderr)
+        return 1
+    finally:
+        try: group.rmdir()
+        except OSError: pass
+
+if __name__ == '__main__':
+    sys.exit(main())
